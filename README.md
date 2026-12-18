@@ -1,61 +1,75 @@
 # Vibe Game Director
 
-**A modular AI skill suite that puts you in the Director's chair — even if you have never coded before.**
+**Make your first game with AI — in plain English, even if you have never written a line of code.**
 
-Built for **Codex**, **Claude**, and **Antigravity** (`SKILL.md` standard), inspired by real beginner bottlenecks when building 3D/2D games with AI agents: endless voice prompt loops on lighting, losing context, fake *"it's ready"* messages, and intimidating technical jargon.
+A small set of instruction files ("skills") for **Codex**, **Claude**, and **Antigravity** that turns your AI coding assistant into a patient game-making partner. It asks you the right questions one at a time, shows you pictures instead of throwing scary tech words at you, and stops the most common time-wasters when making games with AI.
 
 ---
 
-## What It Solves
+## Why this exists
 
-| Typical Vibe Coding Trap | What `vibe-game-director` Does Instead |
+When you try to make a game with AI from scratch, the same frustrating things happen over and over:
+
+| Common frustration | What Vibe Game Director does instead |
 | --- | --- |
-| *"Godot vs Unreal vs Unity?"* — beginners don't know | Asks for **look & feel** first (2D arcade, stylized 3D, realistic 3D) and explains licenses in 1 sentence |
-| 45 minutes prompting a light or dust particles | Builds a tiny **F1 Tuning Panel** (5–6 live sliders saved to `tuning.json`) + native editor keys (`F8`) |
-| AI says *"it's open and ready"* when the window is stale | Enforces a **Verification Contract** (single build target, visible build #, real visual/test proof) |
-| Overdesigning 2D art before any gameplay exists | Guides a **5-Phase Workflow** (10-min Vision → Playable Greybox → Tuning Panel → Atmosphere → Expansion) |
-| Scary gamedev jargon (*Ambient Occlusion, Falloff, IK*) | Uses **plain everyday words**, illustrates visually often, and links a printable A4 visual cheatsheet |
+| *"Should I use Godot, Unity, or Unreal?"* — no idea | Shows you **visual styles** first (2D arcade, stylized 3D, realistic 3D) and explains the cost/license in 1 sentence |
+| Spending 45 minutes telling the AI *"a bit brighter... no, less fog..."* | Adds a simple **F1 slider menu** inside your game so you can drag sliders yourself in 5 seconds and save |
+| The AI says *"it's ready!"* while you're still looking at an old window | Puts a tiny **Build #** number in the corner of the screen and forces the AI to check its own work before saying "done" |
+| Spending hours on pretty art before the character can even move | Guides you through **5 simple steps**: quick idea → playable box test → sliders → look & feel → extras |
+| Confusing jargon (*Ambient Occlusion, Context Window, Falloff, IK*) | Speaks in **everyday English**, uses diagrams with red arrows, and gives you a printable 2-page PDF cheat sheet |
 
 ---
 
-## Included Skills (7 Modular Skills)
+## Printable Visual Cheat Sheet (PDF — 2 A4 Pages)
 
-### Start Here (Conversational — 1 Question at a Time)
-- **`skills/start-here-first-time`** — First game ever: picks look & feel before naming engines, explains publishing/royalties simply (Browser/Godot free, Unreal 5% over $1M, etc.), and walks through setup.
-- **`skills/start-here-second-game`** — Fast track when your environment is already ready: detects installed tools, asks 2 quick questions, jumps straight into Phase 1.
+No scary jargon to memorize — just look where the red arrow points, see what it means in plain English, and copy the exact sentence to tell your AI. Covers **12 essential concepts** (lighting, combat, 3D feet, sliders, AI memory/context window, single helper vs team of agents, localhost & save points).
 
-### Core Workflow & Modules
-- **`skills/vibe-game-director`** *(Core)* — 5-phase state machine with human decision gates, per-turn micro-algorithm (tiered questions, Parking Lot for out-of-phase ideas, anti-swarm guardrails, plain language + visual illustrations).
-- **`skills/vibe-env-setup`** — Guided setup: checks OS/disk/tools, automates CLI installs, opens official browser pages for logins/downloads (never asks for passwords in chat), and verifies launch.
-- **`skills/vibe-tuning-panel`** — Minimal in-game `F1` slider panel + `tuning.json` with precedence rules so the AI never overwrites your manual tweaks.
-- **`skills/vibe-verify-build`** — Zero *"I spoke too soon"*: single build target, visible build stamp, screenshot/test proof, safe checkpoints for binary UE5/Blender assets.
-- **`skills/vibe-visual-vocab`** — Plain-language translation + printable visual cheatsheet.
+👉 **[Download the 2-Page PDF Cheat Sheet (`vibe-game-director-cheatsheet.pdf`)](assets/vibe-game-director-cheatsheet.pdf)**
+
+[![Visual Cheat Sheet Preview — From beginner to pro](assets/cheatsheet-preview.png)](assets/vibe-game-director-cheatsheet.pdf)
 
 ---
 
-## Printable Visual Gamedev Cheatsheet
+## What's inside (7 simple skills)
 
-Don't memorize jargon — keep a 1-page visual reference with labeled diagrams and red arrows pointing right at what each term means:
+### Start here (just 1 question at a time)
+- **`skills/start-here-first-time`** — **Your very first game.** Helps you pick a visual style before naming any software, explains publishing costs simply (free browser games, free Godot, Unreal free until $1M revenue, etc.), and walks you through installing what you need.
+- **`skills/start-here-second-game`** — **Already have your tools installed?** Checks what's on your PC, asks 2 quick questions, and jumps straight into building.
 
-![Visual Gamedev Cheatsheet Preview](assets/cheatsheet-preview.png)
+### Helper skills (loaded automatically when needed)
+- **`skills/vibe-game-director`** — Keeps the project on track in 5 clear steps, saves cool "later" ideas in a side list so you don't get sidetracked, and reminds the AI to use simple words and pictures.
+- **`skills/vibe-env-setup`** — Helps install the game tools on your PC, opens official download/login pages in your browser (never asks for your passwords in chat), and tests that everything launches.
+- **`skills/vibe-tuning-panel`** — Builds a tiny `F1` slider menu inside your game so you can tweak speed, camera, and lights live — and saves your numbers so the AI doesn't accidentally wipe them out.
+- **`skills/vibe-verify-build`** — Stops the AI from claiming *"it's updated!"* when nothing changed. Uses one game window, a visible build number, visual checks, and safe undo backups.
+- **`skills/vibe-visual-vocab`** — Reminds the AI to explain things in everyday words first, draw diagrams with arrows, and point to the printable PDF cheat sheet.
 
 ---
 
-## 10-Second Install
+## How to install (30 seconds)
 
-Clone this repo and copy the folders inside `skills/` into your AI agent's skills directory:
+> [!WARNING]
+> **Security Warning — Be careful about Prompt Injection**
+>
+> **Prompt injection** is a type of attack where untrusted or poisoned AI skills hide secret instructions inside normal-looking text — for example, tricking your AI assistant into running harmful commands, stealing files, or changing settings behind your back.
+>
+> **Always protect yourself:**
+> - Only install skills from people you trust.
+> - **Read the `SKILL.md` files before installing them** — every skill in this repo is just short, plain-English text (no hidden code, no executables, no network scripts). You can read all 7 files in 2 minutes right here on GitHub.
 
-```bash
-git clone https://github.com/Otacon-spec/vibe-game-director.git
-```
-
-- **Codex / Claude Code:** copy `skills/*` into `~/.codex/skills/` or `~/.claude/skills/` (or `.agents/skills/` inside your project).
-- **Start a new chat** and run:
-  - `/start-here-first-time` *(first game — full guided setup)*
-  - `/start-here-second-game` *(returning — jump straight to building)*
+### Steps
+1. Download or clone this repository:
+   ```bash
+   git clone https://github.com/Otacon-spec/vibe-game-director.git
+   ```
+2. Copy the folders inside `skills/` into your AI app's skills folder:
+   - **Codex:** `~/.codex/skills/` (or `.agents/skills/` inside your game folder)
+   - **Claude Code:** `~/.claude/skills/`
+3. Open a new chat with your AI and type:
+   - `/start-here-first-time` *(if this is your first game)*
+   - `/start-here-second-game` *(if your game tools are already set up)*
 
 ---
 
 ## License
 
-MIT
+MIT — free to use, modify, and share.

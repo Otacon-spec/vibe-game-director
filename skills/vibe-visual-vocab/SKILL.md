@@ -17,8 +17,8 @@ Load this skill whenever explaining a visual, lighting, animation, or game-desig
    - *"I'll add a single dusty sunbeam coming through the crack in the door (**Volumetric Fog / Light Shaft**)."*
    - *"Let's test the fight with plain boxes first (**Greyboxing**) so we nail the fun before spending time on graphics."*
 
-## Everyday-to-Gamedev Quick Map
-| What the creator says | Plain meaning | Word the AI understands immediately |
+## Everyday-to-Pro Quick Map (From beginner to pro)
+| What the creator says | Plain meaning | Pro term (optional) |
 | --- | --- | --- |
 | *"Shadows where objects touch corners"* | Soft dark contact shadows in crevices | **Ambient Occlusion** |
 | *"Visible sunbeam / god ray in the air"* | Light beam catching air/dust | **Volumetric Fog / Light Shaft** |
@@ -29,6 +29,9 @@ Load this skill whenever explaining a visual, lighting, animation, or game-desig
 | *"Can't get hit during a dodge roll"* | Brief invulnerability window | **I-frames (Invincibility frames)** |
 | *"Mouse leaves the game window"* | Locking the cursor inside the game | **Mouse Capture / Input Mode** |
 | *"Feet sliding on the floor"* | Feet planting naturally on ground | **Inverse Kinematics (IK) / Root Motion** |
+| *"Why did the AI forget what we said earlier?"* | The AI's short-term memory box filled up | **Context Window & Tokens** |
+| *"Should I use 8 AIs at once?"* | 1 helper vs a parallel team on separate files | **Agent vs Swarm (Sub-agents)** |
+| *"How do I know I'm looking at the new version?"* | Your PC hosting the game + visible build # + save point | **Localhost, Build Stamp & Checkpoint** |
 
 ## Visual Cheatsheet
-Keep explanations visual: refer to `assets/cheatsheet-preview.png` or draw a simple labeled diagram with arrows whenever introducing a new visual concept.
+Keep explanations visual: refer to the printable 2-page PDF `assets/vibe-game-director-cheatsheet.pdf` (preview: `assets/cheatsheet-preview.png`) or draw a simple labeled diagram with arrows whenever introducing a new visual concept.
