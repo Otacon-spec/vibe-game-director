@@ -68,7 +68,15 @@ If your app offers slash commands, try `/im-stuck`. Otherwise ask it to use the 
 
 ## What if I get stuck?
 
-Tell the agent what you expected. A screenshot helps if you can share one. After two failed fixes for the same problem, the agent should stop, record what it tried and give you a message for a fresh chat. Open that chat in the same project so it can read your notes.
+Tell the agent what you expected and what happened instead. A screenshot helps if you can share one.
+
+**Why start a fresh chat?** In a long conversation, the AI can get tangled up in its earlier guesses. Imagine your character won’t jump. The AI guesses that gravity is too strong and keeps adjusting it. Meanwhile, nobody has checked whether the game even notices when you press the jump button.
+
+After two failed fixes for the same problem, the agent should pause, save what worked and what failed, and give you a short message to copy.
+
+**Open a new chat in the same project and paste that message.** Your game files stay where they are. The AI can read the notes and try a different idea without having to sort through every guess in the old chat. In this example, it could start by checking the jump button.
+
+## Learn as you play
 
 As you play, you'll pick up useful words. For example, the invisible area where your sword can hit something is called a **hitbox**. Ask the agent to draw it on a screenshot.
 
