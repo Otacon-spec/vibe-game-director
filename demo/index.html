@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Ferry · Build #1</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090e22;color:white;font:16px system-ui;min-height:100vh;display:grid;place-items:center}
+main{width:min(100%,800px);position:relative}canvas{display:block;width:100%;touch-action:none}
+footer{display:flex;align-items:center;justify-content:space-between;padding:10px;gap:6px}
+button{background:#283558;color:white;border:1px solid #61779d;border-radius:10px;padding:10px;cursor:pointer}
+aside{position:absolute;top:15%;right:4%;padding:20px;background:#101933f7;border:1px solid #778ca5;border-radius:14px}
+label{display:flex;justify-content:space-between;gap:8px;margin:12px 0}input{accent-color:#69e8db;width:110px}
+</style>
+<main><canvas width="800" height="420" aria-label="Move your boat with arrow keys or touch. Catch five stars before missing three."></canvas>
+<footer><span>← → or drag to sail</span><button id="panel">F1 · Settings</button><button id="reset">Restart</button></footer>
+<aside hidden><b>Settings · paused</b><div></div><button id="defaults">Defaults</button> <button id="save">Save & play</button></aside></main>
+<script>
+const canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d'), menu=document.querySelector('aside')
+const simple=location.hash==='#boxes'
+const settings={'Boat speed':400,'Star speed':110,'Boat width':100,'Moon glow':50,'Waves':6}
+const defaults={...settings}
+try {
+ const old=JSON.parse(localStorage.starFerry)
+ for(const key in settings) if(Number.isFinite(old[key])) settings[key]=old[key]
+} catch {}
+for(const [i,key] of Object.keys(settings).entries()){
+ const label=document.createElement('label'), slider=document.createElement('input')
+ slider.type='range'
+ slider.min=[180,60,70,0,0][i]
+ slider.max=[640,220,150,100,12][i]
+ slider.value=settings[key]
+ slider.oninput=()=>settings[key]=Number(slider.value)
+ label.append(key,slider)
+ menu.querySelector('div').append(label)
+}
+let x,y,target,score,miss,end,last=0
+const keys=new Set()
+function restart(){
+ x=400;y=80;target=400;score=miss=0;end='';keys.clear();menu.hidden=true
+}
+restart()
+document.querySelector('#reset').onclick=restart
+function toggle(){menu.hidden=!menu.hidden;keys.clear()}
+document.querySelector('#panel').onclick=toggle
+document.querySelector('#defaults').onclick=()=>{
+ Object.assign(settings,defaults)
+ menu.querySelectorAll('input').forEach((el,i)=>el.value=Object.values(defaults)[i])
+}
+document.querySelector('#save').onclick=()=>{
+ try{localStorage.starFerry=JSON.stringify(settings);toggle()}
+ catch{alert('Storage is unavailable. Use F1 to play with these settings for this session.')}
+}
+onkeydown=e=>{
+ if(e.key==='F1'){e.preventDefault();if(!e.repeat)toggle()}
+ if(!menu.hidden)return
+ if(e.key.startsWith('Arrow')){e.preventDefault();keys.add(e.key)}
+ if(e.key==='r')restart()
+}
+onkeyup=e=>keys.delete(e.key)
+onblur=()=>keys.clear()
+function steer(e){
+ const r=canvas.getBoundingClientRect()
+ if(!menu.hidden)return
+ if(end)return
+ x=(e.clientX-r.left)*800/r.width
+}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);steer(e)}
+canvas.onpointermove=e=>{if(e.buttons)steer(e)}
+function shape(points,color){
+ ctx.fillStyle=color;ctx.beginPath()
+ for(const p of points)ctx.lineTo(...p)
+ ctx.closePath();ctx.fill()
+}
+function circle(a,b,r,color){
+ ctx.fillStyle=color;ctx.beginPath();ctx.arc(a,b,r,0,Math.PI*2);ctx.fill()
+}
+function words(str,a,b,size=18,color='white'){
+ ctx.fillStyle=color;ctx.font='bold '+size+'px system-ui';ctx.fillText(str,a,b)
+}
+function frame(t){
+ const dt=Math.min(.05,(t-last)/1000);last=t
+ const w=settings['Boat width']/2
+ if(!end&&menu.hidden){
+  x+=dt*settings['Boat speed']*(Number(keys.has('ArrowRight'))-Number(keys.has('ArrowLeft')))
+  y+=dt*settings['Star speed']
+  if(y>=320){
+   if(Math.abs(x-target)<=w)score++
+   else miss++
+   if(score===5)end='Five stars! You win.'
+   if(miss===3)end='Three missed. Try again!'
+   y=75;target=[400,180,650,290,540,100,460,230][score+miss]
+  }
+ }
+ x=Math.max(w,Math.min(800-w,x))
+ const sky=ctx.createLinearGradient(0,0,0,360)
+ sky.addColorStop(0,'#101439');sky.addColorStop(.63,'#514388');sky.addColorStop(1,'#fb9579')
+ ctx.fillStyle=simple?'#293147':sky;ctx.fillRect(0,0,800,420)
+ if(!simple){
+  for(let i=1;i<94;i++)circle(i*137%800,55+i*i%185,i%3*.55+.4,'#fffa')
+  ctx.shadowColor='#ffcf80';ctx.shadowBlur=settings['Moon glow']
+  circle(635,142,52,'#fff0c4');ctx.shadowBlur=0
+  for(let i=0;i<2;i++){
+   const line=[[0,350]]
+   for(let j=0;j<=16;j++)line.push([j*50,270+35*i-55*Math.cos(j*.8+i)-20*Math.sin(j*3)])
+   shape([...line,[800,350]],i?'#22254c':'#493865')
+  }
+ }
+ ctx.fillStyle='#132545';ctx.fillRect(0,340,800,80)
+ if(!simple){
+  for(let i=0;i<95;i++){
+   ctx.fillStyle=i%4?'#477ba0':'#edb68d'
+   ctx.fillRect(i*89%800,345+i*37%75+settings.Waves*Math.sin(t/500+i),12+i%21,2)
+  }
+  shape([[x-w,320],[x+w,320],[x+w*.64,345],[x-w*.64,345]],'#59e1d3')
+  shape([[x-4,267],[x-4,314],[x-35,314]],'#fff3cc')
+  shape([[x+2,277],[x+2,314],[x+30,314]],'#ff9477')
+  ctx.shadowBlur=20;ctx.shadowColor='#ffe576'
+  shape(Array.from({length:10},(_,i)=>{
+   const a=i*Math.PI/5,r=i%2?9:20
+   return [target+r*Math.sin(a),y-r*Math.cos(a)]
+  }),'#ffed86');ctx.shadowBlur=0
+ }else{
+  ctx.fillStyle='#6bead8';ctx.fillRect(x-w,320,w*2,24)
+  ctx.fillStyle='#ffed86';ctx.fillRect(target-12,y-12,24,24)
+ }
+ words('STAR FERRY',24,36,23,'#78efda')
+ words('Caught '+score+'/5     Missed '+miss+'/3',315,35)
+ words('Build #1',706,34,15,'#c7cfee')
+ if(end){ctx.fillStyle='#101831ed';ctx.fillRect(0,148,800,104);ctx.textAlign='center';words(end,400,195,30);words('Press R or Restart',400,228);ctx.textAlign='left'}
+ requestAnimationFrame(frame)
+}
+requestAnimationFrame(frame)
+</script></html>

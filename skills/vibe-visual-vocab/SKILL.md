@@ -7,6 +7,15 @@ description: Plain-language communication and visual illustration guide for non-
 
 Load this skill whenever explaining a visual, lighting, animation, or game-design concept to a beginner.
 
+## Learn as you go
+Use one example from the current game. Point to what changes, then give one optional name. Skip the lesson if the player wants to keep going. Example:
+
+> Your sword can reach this far. The game checks for enemies inside this area. It’s called a hitbox.
+>
+> Player ⚔ → [ sword’s reach ]   enemy outside → safe
+
+If the PDF is absent locally, link to https://github.com/Otacon-spec/vibe-game-director/blob/main/assets/vibe-game-director-cheatsheet.pdf.
+
 ## Core rules
 1. **Speak human first:** never drop scary technical terms (*Ambient Occlusion*, *Inverse Kinematics*, *Volumetric Fog*, *Draw Call*) without first describing what the player actually sees on screen.
 2. **Illustrate visually whenever possible:**
@@ -34,4 +43,4 @@ Load this skill whenever explaining a visual, lighting, animation, or game-desig
 | *"How do I know I'm looking at the new version?"* | Your PC hosting the game + visible build # + save point | **Localhost, Build Stamp & Checkpoint** |
 
 ## Visual Cheatsheet
-Keep explanations visual: refer to the printable 2-page PDF `assets/vibe-game-director-cheatsheet.pdf` (preview: `assets/cheatsheet-preview.png`) or draw a simple labeled diagram with arrows whenever introducing a new visual concept.
+Keep explanations visual: refer to the printable 4-page PDF `assets/vibe-game-director-cheatsheet.pdf` (preview: `assets/cheatsheet-preview.png`) or draw a simple labeled diagram with arrows whenever introducing a new visual concept.

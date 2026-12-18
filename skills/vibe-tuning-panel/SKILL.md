@@ -10,6 +10,8 @@ Load this skill in **Phase 2** (or whenever the user starts spending multiple pr
 **Core Vibe Engineering principle:**
 > Never spend 45 minutes prompting continuous values. Build a tiny control panel once, let the human dial in the exact look in 5 seconds, and save those values to a file the AI respects.
 
+For a standalone browser file without file access, use local browser storage for the same settings instead of tuning.json throughout. Explain where values live, handle unavailable storage honestly, and verify by reloading.
+
 ## Keep v1 minimal (avoid over-engineering!)
 Do **NOT** build a giant custom 3D editor from scratch. Build ONLY:
 1. **A `tuning.json` file** at the project root holding **5–6 scalar parameters** with safe min/max ranges and defaults, e.g.:

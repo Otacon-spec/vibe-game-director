@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="184" viewBox="0 0 800 184">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#152454"/><stop offset="1" stop-color="#ffac85"/></linearGradient>
+<linearGradient id="sail"><stop stop-color="#bc9983"/><stop offset=".6" stop-color="#fff5d5"/><stop offset="1" stop-color="#dbb99b"/></linearGradient>
+</defs>
+<rect width="800" height="184" rx="14" fill="#121c39"/>
+<rect x="8" y="8" width="256" height="136" rx="9" fill="#52488a"/>
+<circle cx="206" cy="48" r="20" fill="#ffefc0"/>
+<path fill="#fff2cb" d="M132 28v70H81Z"/><path fill="#ff9179" d="M140 47v51h40Z"/>
+<path fill="#62dfce" d="M67 104h138l-24 25H91Z"/>
+<rect x="272" y="8" width="256" height="136" rx="9" fill="#335171"/>
+<path fill="#df9975" d="M390 25l15 5v67l-15-5Z"/><path fill="#ffe1ad" d="M390 25v67l-53-14Z"/>
+<path fill="#ff9477" d="M411 45v52l42 9Z"/>
+<path fill="#96ebd5" d="M318 89l47-8 119 28-47 10Z"/>
+<path fill="#35b8bc" d="M318 89l119 30-7 19-90-24Z"/><path fill="#198991" d="M437 119l47-10-19 20-35 9Z"/>
+<rect x="536" y="8" width="256" height="136" rx="9" fill="url(#sky)"/>
+<circle cx="735" cy="50" r="22" fill="#fff3cd"/>
+<path fill="#273757" d="M536 111l39-30 30 18 42-7 58 16 87-35v71H536Z"/>
+<path fill="url(#sail)" d="M660 18Q646 57 598 99Q630 92 660 105Z M665 35Q682 75 717 105L665 104Z"/>
+<path stroke="#432d32" stroke-width="3" d="M662 17v101"/>
+<path fill="#0b1933" d="M582 106Q663 118 743 107L718 125H605Z"/>
+<path stroke="#fabc94" d="M589 129h148m-117 6h89m-50 5h60"/>
+<g fill="white" text-anchor="middle" font-family="sans-serif" font-size="16"><text x="136" y="170">Paper cutout</text><text x="400" y="170">Chunky toy</text><text x="664" y="170">Natural light</text></g>
+</svg>

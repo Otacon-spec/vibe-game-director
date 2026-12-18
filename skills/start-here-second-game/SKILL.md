@@ -15,15 +15,15 @@ Use this flow when the user has already built at least one prototype with AI and
 ## Fast-track flow (max 2 turns before building)
 
 ### Turn 1 — Idea + target look
-Ask in one short message:
-*"What are we building today, and what's the visual vibe (2D / stylized 3D / realistic 3D)?"*
+If there are project notes and the user wants to continue, read them and resume the recorded phase instead. Otherwise ask one question at a time. Skip known answers:
+*"What would you like to make today?"*
 
 ### Turn 2 — Today's playable goal + stack confirmation
 Based on what is already installed on their machine, propose:
-1. **Stack** (defaulting to what they already have working, unless their new idea clearly fits another stack better).
-2. **Today's Vertical Slice goal** (e.g., *"1 room + movement + 1 attack + 1 enemy that reacts"*).
+1. **Tool** (defaulting to what they already have working, unless their new idea clearly fits another stack better).
+2. **Today’s playable goal** (e.g., *"1 room + movement + 1 attack + 1 enemy that reacts"*).
 
-Ask: *"Ready to start on [stack] with today's goal: [1-line playable goal]?"*
+Ask: *"Ready to start on [tool] with today's goal: [1-line playable goal]?"*
 
 ### Handoff
 As soon as they say yes:

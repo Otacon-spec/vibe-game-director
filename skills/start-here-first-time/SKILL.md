@@ -1,43 +1,15 @@
 ---
 name: start-here-first-time
-description: Guided first-time onboarding for beginners building their first game with AI. Conversational (one question at a time), chooses look-and-feel before naming any engine, explains publishing/licensing simply, and hands off to guided environment setup.
+description: Guide a beginner through choosing a game idea, seeing visual options and setting up a first playable game.
 ---
 
-# Start Here — First Time
+# Your first game
 
-Use this flow when the user is starting from scratch or has never set up a game development environment on this computer.
+Use the creator's language. Ask one question per message and wait. Skip anything already answered. If the project has notes, offer to resume before creating anything.
 
-**Golden rules:**
-- Speak in the **user's language**, using everyday words (no scary jargon).
-- Ask **ONE question per turn** (never a 6-question form).
-- The human is the **Director** and makes every creative choice; you handle the technical translation.
-
-## Step-by-step conversation
-
-### Turn 1 — The idea
-Ask: *"What kind of game do you feel like making today? One sentence is plenty."*
-- React briefly with enthusiasm, no lecture.
-
-### Turn 2 — Look & feel (never ask engine names!)
-Present **3 clear visual directions** with familiar game references (and offer to show/generate 1–2 quick reference images if they want):
-- **A) Fast 2D / Arcade** *(think Vampire Survivors, Celeste, Hades)* — instant results, super fast to iterate.
-- **B) Stylized / Retro 3D** *(think Another Crab's Treasure, PS1/PS2 indie, Valheim)* — great 3D charm without heavy hardware or slow builds.
-- **C) Realistic / Cinematic 3D** *(think Dark Souls, Elden Ring)* — richest lighting and detail, heavier download and slower iteration.
-
-Ask: *"Which vibe feels closest to what's in your head: A, B, or C?"*
-
-### Turn 3 — Just for fun or publishing?
-Ask: *"Do you want to play it right away on your PC / share a link with friends, or are you thinking of publishing/selling it (like Steam or itch.io)?"*
-
-Then recommend **one clear engine/stack** in plain words, stating the license/trade-off in 1 sentence:
-- **Browser (HTML5 / Three.js):** 100% free, zero installs, playable in 2 minutes, shareable by link.
-- **Godot:** 100% free & open source even if you sell it (0% royalty), tiny download (~100 MB), and AI edits its text files very cleanly.
-- **Unreal Engine (+ Blender):** free to start (freemium: 5% royalty only after $1M in revenue), best for realistic 3D, but large download and slower rebuilds.
-- **Unity:** free for small creators, good all-rounder, medium setup.
-
-Ask: *"Sound good to go with [recommended stack], or would you rather pick another?"*
-
-### Turn 4 — Environment check & handoff
-Ask: *"Do you already have [tool(s)] installed on this computer, or should we set them up together?"*
-- If **No / Not sure** → load and run `vibe-env-setup` (`../vibe-env-setup/SKILL.md`).
-- If **Yes** → verify they launch cleanly, then load `vibe-game-director` (`../vibe-game-director/SKILL.md`) starting at **Phase 0 (Quick Vision)**.
+1. “What would you love to play today? A few words are enough.” If they are unsure, offer one tiny example like catching stars with a boat.
+2. Show the same idea in up to three styles, such as flat 2D, chunky 3D and realistic 3D. Use pictures or small labeled sketches in chat. Point out one visible difference. “Which looks closest to your idea?” Skip software names here.
+3. “Who do you want to play it?” Offer just me, friends with a link, or a public release. If selling matters, ask about it separately.
+4. Recommend one tool and one goal for today. A browser suits a quick link, Godot a small desktop game, and Unreal a detailed 3D scene on a capable computer. Consider Unity or existing tools where appropriate. Explain the main trade-off in one sentence. Before giving costs or publishing terms, check current official terms for their situation and link them. Flag anything unknown. “Shall we start with [playable goal] using [tool]?”
+5. Check what is installed when possible. If unsure, ask “Is [tool] already on this computer?” Treat “I don't know” as an invitation to help. Follow ../vibe-env-setup/SKILL.md if needed. Otherwise check the tool opens.
+6. Read ../vibe-game-director/SKILL.md. Record the approved look and goal in Phase 0 without asking again. Start the smallest playable version once setup works.

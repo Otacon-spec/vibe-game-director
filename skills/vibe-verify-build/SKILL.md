@@ -24,8 +24,9 @@ You are **forbidden** from saying *"it's ready"*, *"it's open"*, or *"it's fixed
   - Version text configs (`DESIGN.md`, `STATE.md`, `tuning.json`, scripts, source code) in Git, and take explicit named milestone snapshots (or Git LFS if configured) for binary assets so the repo never balloons to gigabytes.
 
 ## Update `STATE.md` (max 25 lines)
-After every verified build, overwrite `STATE.md` cleanly with:
+After every verified build, update `STATE.md` cleanly with:
 - Current Phase & Build #
 - What works right now (3 bullets max)
 - Active `tuning.json` overrides
 - Next recommended step
+- Preserve unresolved problems, failed attempts, evidence and the last working checkpoint until resolved.
