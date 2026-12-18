@@ -4,6 +4,9 @@
 
 A small set of instruction files ("skills") for **Codex**, **Claude**, and **Antigravity** that turns your AI coding assistant into a patient game-making partner. It asks you the right questions one at a time, shows you pictures instead of throwing scary tech words at you, and stops the most common time-wasters when making games with AI.
 
+### What is a skill? (in 10 seconds)
+A **skill** is just a short, plain-English **recipe file (`SKILL.md`)** that teaches your AI *how* to work with you — so you don't have to repeat the same rules in every new chat (*"use simple words, ask 1 question at a time, save backups, prove the game actually launched"*). It's **not** a hidden program or mystery app: it's normal text anyone can open and read in 30 seconds.
+
 ---
 
 ## Why this exists
