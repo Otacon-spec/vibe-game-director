@@ -20,11 +20,21 @@ When you try to make a game with AI from scratch, the same frustrating things ha
 
 ---
 
-## Printable Visual Cheat Sheet (PDF — 2 A4 Pages)
+## Printable Visual Cheat Sheets (2 PDFs — A4 Ready)
 
-No scary jargon to memorize — just look where the red arrow points, see what it means in plain English, and copy the exact sentence to tell your AI. Covers **12 essential concepts** (lighting, combat, 3D feet, sliders, AI memory/context window, single helper vs team of agents, localhost & save points).
+No scary jargon to memorize — keep these two printable 2-page PDFs next to your keyboard:
 
-👉 **[Download the 2-Page PDF Cheat Sheet (`vibe-game-director-cheatsheet.pdf`)](assets/vibe-game-director-cheatsheet.pdf)**
+### 1. The 8-Step Workflow Algorithm (How to build without getting stuck)
+Plan your vision & docs → set up Git & engine → greybox first → small steps with build proof → F1 sliders → **fresh chat reset when stuck** → screenshots & parking lot → polish & ship.
+
+👉 **[Download the Workflow Cheat Sheet PDF (`vibe-game-workflow-cheatsheet.pdf`)](assets/vibe-game-workflow-cheatsheet.pdf)**
+
+[![Visual Workflow Cheat Sheet Preview — The Vibe Game Director Loop](assets/workflow-preview.png)](assets/vibe-game-workflow-cheatsheet.pdf)
+
+### 2. From Beginner to Pro — 12 Visual Terms (3D, Gameplay & AI Memory)
+Look where the red arrow points, see what it means in plain English, and copy the exact sentence to tell your AI (lighting, combat, 3D feet, sliders, AI context window, single helper vs team of agents, localhost & save points).
+
+👉 **[Download the Words & 3D Cheat Sheet PDF (`vibe-game-director-cheatsheet.pdf`)](assets/vibe-game-director-cheatsheet.pdf)**
 
 [![Visual Cheat Sheet Preview — From beginner to pro](assets/cheatsheet-preview.png)](assets/vibe-game-director-cheatsheet.pdf)
 
