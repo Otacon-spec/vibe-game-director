@@ -46,31 +46,6 @@ Use my language and ask one simple question at a time.
 
 If your app offers slash commands, try `/im-stuck`. Otherwise ask it to use the skill by name. The other five helpers cover planning, setup, controls, testing and visual explanations.
 
-## From idea to playable game
-
-> “I want to steer a little boat and catch falling stars.”
-
-**Pick a look.** These three AI illustrations show possible art directions for a quiet lake. Click a picture to enlarge it. The game you can play below uses simple 2D shapes.
-
-| 2D · Start here | Stylized 3D · More work | Realistic 3D · Advanced |
-| :---: | :---: | :---: |
-| [![Flat shapes and a few short lines on calm water](assets/boat-2d.png)](assets/boat-2d.png) | [![A low-poly sailboat on a flat lake](assets/boat-3d.png)](assets/boat-3d.png) | [![Wooden dinghy with fabric sails on still water](assets/boat-realistic.png)](assets/boat-realistic.png) |
-| Draw a boat and slide a few lines across the lake. | Build the hull and sails from simple shapes. Use a flat surface for water. | Start with a detailed boat model, wood and cloth textures, and carefully placed light. |
-
-**Keep the water simple.** A tiny up-and-down motion can make the boat feel afloat. Skip spray, breaking waves and fluid simulation for the first version. Try the controls before adding detail.
-
-**Try the movement.** Catch five stars before you miss three. Start with simple blocks, then use **F1** or **Settings** to adjust how fast the boat moves.
-
-| First playable version | Adjust the controls |
-| --- | --- |
-| ![A yellow square falls toward the blue boat](assets/prototype.png) | ![Five sliders for speed, width, glow and waves](assets/settings.png) |
-
-**Add the night sky.** This is a recording of Star Ferry. Download the game below to play.
-
-![A sailboat catches stars under a full moon and the player adjusts its speed](assets/star-ferry.gif)
-
-[Open the game file on GitHub](demo/index.html), click **Download raw file**, then open the downloaded HTML file in your browser. Use the arrow keys or drag. Click outside the panel, click **×**, or press **Esc** or **F1** to resume. Choose **Save & play** to remember settings in that browser. [View a still image](assets/ferry.png).
-
 ## What if I get stuck?
 
 Tell the agent what you expected and what happened instead. A screenshot helps if you can share one.
