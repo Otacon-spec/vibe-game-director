@@ -88,6 +88,7 @@ Look where the red arrow points, see what it means in plain English, and copy th
 
 Once you're comfortable with these starter skills, here are popular, well-known open-source skill collections on GitHub you can explore *(as always, skim any `SKILL.md` file before installing it)*:
 
+- **[`Otacon-spec/skills-plain-english`](https://github.com/Otacon-spec/skills-plain-english)** *(plain-English fork of **[`mattpocock/skills`](https://github.com/mattpocock/skills)**)* — ⭐ **Especially recommended: `improve-codebase-architecture`!** During long AI coding sessions, projects naturally pile up messy or duplicate code — run this skill every few sessions for a safe "spring cleaning" with a visual Before/After report. Also includes plain-English versions of `handoff` (fresh chat summary) and `diagnosing-bugs` (no random guessing).
 - **[`obra/superpowers`](https://github.com/obra/superpowers)** — Widely used skills for brainstorming, step-by-step planning, and systematic bug-hunting (stops the AI from randomly guessing fixes).
 - **[`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** — 80+ game-engine skills for Godot, Unreal, Unity, Three.js, Phaser, and Roblox.
 - **[`EL4CTEO/blender-skills`](https://github.com/EL4CTEO/blender-skills)** — Dedicated Blender 3D workflows (modeling, UV unwrapping, materials, rigging, animation, and game export).
