@@ -4,8 +4,6 @@
 
 Built for **Codex**, **Claude**, and **Antigravity** (`SKILL.md` standard), inspired by real beginner bottlenecks when building 3D/2D games with AI agents: endless voice prompt loops on lighting, losing context, fake *"it's ready"* messages, and intimidating technical jargon.
 
-> 🌐 Free lessons, interactive labs & printable cheatsheet: **[vibeengineerit.com](https://vibeengineerit.com)**
-
 ---
 
 ## What It Solves
@@ -37,9 +35,7 @@ Built for **Codex**, **Claude**, and **Antigravity** (`SKILL.md` standard), insp
 
 ## Printable Visual Gamedev Cheatsheet
 
-Don't memorize jargon — print the 1-page A4 sheet with labeled diagrams and red arrows pointing right at what each term means:
-
-👉 **[Open & Print the Visual Cheatsheet (EN / IT)](https://vibeengineerit.com/cheatsheet-gamedev.html)**
+Don't memorize jargon — keep a 1-page visual reference with labeled diagrams and red arrows pointing right at what each term means:
 
 ![Visual Gamedev Cheatsheet Preview](assets/cheatsheet-preview.png)
 
@@ -60,8 +56,6 @@ git clone https://github.com/Otacon-spec/vibe-game-director.git
 
 ---
 
-## Learn More
+## License
 
-- **Full free curriculum & interactive labs:** [https://vibeengineerit.com](https://vibeengineerit.com)
-- **Interactive Token & Context Lab:** [https://vibeengineerit.com/laboratorio-token-contesto.html](https://vibeengineerit.com/laboratorio-token-contesto.html)
-- **License:** MIT
+MIT

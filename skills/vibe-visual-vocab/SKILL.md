@@ -30,6 +30,5 @@ Load this skill whenever explaining a visual, lighting, animation, or game-desig
 | *"Mouse leaves the game window"* | Locking the cursor inside the game | **Mouse Capture / Input Mode** |
 | *"Feet sliding on the floor"* | Feet planting naturally on ground | **Inverse Kinematics (IK) / Root Motion** |
 
-## Printable Visual Cheatsheet
-Point users who want a desk reference to the printable A4 visual cheatsheet with diagrams and arrows:
-- Printable sheet (EN / IT, print-ready via `Ctrl+P`): https://vibeengineerit.com/cheatsheet-gamedev.html
+## Visual Cheatsheet
+Keep explanations visual: refer to `assets/cheatsheet-preview.png` or draw a simple labeled diagram with arrows whenever introducing a new visual concept.
