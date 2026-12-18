@@ -60,11 +60,11 @@ If your app offers slash commands, try `/im-stuck`. Otherwise ask it to use the 
 | --- | --- |
 | ![A yellow square falls toward the blue boat](assets/prototype.png) | ![Five sliders for speed, width, glow and waves](assets/settings.png) |
 
-**Add the night sky.** Here's the finished game, Star Ferry.
+**Add the night sky.** This is a recording of Star Ferry. Download the game below to play.
 
 ![A sailboat catches stars under a full moon and the player adjusts its speed](assets/star-ferry.gif)
 
-[Open the game file on GitHub](demo/index.html), click **Download raw file**, then open the downloaded HTML file in your browser. Use the arrow keys or drag. Choose **Save & play** to remember settings in that browser. [View a still image](assets/ferry.png).
+[Open the game file on GitHub](demo/index.html), click **Download raw file**, then open the downloaded HTML file in your browser. Use the arrow keys or drag. Click outside the panel, click **×**, or press **Esc** or **F1** to resume. Choose **Save & play** to remember settings in that browser. [View a still image](assets/ferry.png).
 
 ## What if I get stuck?
 
