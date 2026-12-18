@@ -50,9 +50,11 @@ If your app offers slash commands, try `/im-stuck`. Otherwise ask it to use the 
 
 > “I want to steer a little boat and catch falling stars.”
 
-**Pick a look.** Imagine the same boat as a flat paper cutout, a chunky 3D toy or a realistic sailboat. For this example we chose the paper cutout.
+**Pick a look.** Which boat would you like to steer? Click any picture to see it up close. These are concept images. We chose a simple 2D version for the playable demo.
 
-![Three sketches of the same boat in different styles](assets/looks.svg)
+| Hand-drawn 2D | Stylized 3D | Realistic 3D |
+| :---: | :---: | :---: |
+| [![Illustrated sailboat against a violet sunset](assets/boat-2d.png)](assets/boat-2d.png) | [![Sculpted wooden boat on faceted waves](assets/boat-3d.png)](assets/boat-3d.png) | [![Moonlit sailboat with translucent sails and detailed spray](assets/boat-realistic.png)](assets/boat-realistic.png) |
 
 **Try the movement.** Catch five stars before you miss three. Start with simple blocks, then use **F1** or **Settings** to adjust how fast the boat moves.
 
@@ -84,7 +86,7 @@ As you play, you'll pick up useful words. For example, the invisible area where 
 
 ### How to Make Your First Game
 
-[Download the eight steps (2 A4 pages)](assets/vibe-game-workflow-cheatsheet.pdf). Start with an idea, save your progress, try small changes and learn when to start a fresh chat.
+[Download the eight steps (2 A4 pages)](assets/vibe-game-workflow-cheatsheet.pdf). At any step, change one thing, play, compare and decide whether to keep it. Repeat as often as you need. That’s what it means to **iterate**.
 
 [![Preview of both workflow pages](assets/workflow-preview.png)](assets/vibe-game-workflow-cheatsheet.pdf)
 

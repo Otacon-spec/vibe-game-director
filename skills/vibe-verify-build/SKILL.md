@@ -17,6 +17,8 @@ You are **forbidden** from saying *"it's ready"*, *"it's open"*, or *"it's fixed
    - For **visuals/lighting/UI:** capture a fresh screenshot/frame from the *actual running build* and inspect it yourself before showing the human. If it looks wrong or unchanged, fix it BEFORE announcing completion.
 4. **Honest reporting:** if a build is still compiling or failed, say so plainly in 1 line. Never announce *"opening now"* before the process has actually started and passed health checks.
 
+Before running tests, inspect unfamiliar scripts and use isolation for untrusted projects. Stage only intended files, check the staged diff for secrets and unrelated edits, and respect the user’s commit policy.
+
 ## Safe Checkpoints (especially for Unreal / Blender)
 - **Web / Godot (text-based):** small, clean Git commits after every verified milestone (`git status` + diff check).
 - **Unreal / Blender (large binaries `.uasset`, `.umap`, `.blend`):**
