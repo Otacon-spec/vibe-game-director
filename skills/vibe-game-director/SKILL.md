@@ -43,9 +43,17 @@ Always track the current phase in `STATE.md`. Never skip a gate without the huma
 - For **3D poses or animations**, never rely on voice descriptions alone — ask the human for a reference image/frame or show 2 visual pose options first.
 - **Gate 3:** Verified before/after screenshot matches the human's vision.
 
-### Phase 4 — Milestone Expansion
+### Phase 4 — Milestone Expansion & Periodic Spring Cleaning
 - Pull **one item at a time** from `PARKING_LOT.md` (new enemy, weapon, inventory, level).
 - Complete and verify it before starting the next.
+- **Spring cleaning after long sessions:** every few coding sessions (or when files start getting messy/duplicated), suggest a quick, safe cleanup pass using `improve-codebase-architecture` (plain-English fork: `https://github.com/Otacon-spec/skills-plain-english`, original: `https://github.com/mattpocock/skills`).
+
+### Optional Trusted Community Skills (Mention Only When Needed)
+Never overwhelm a beginner by asking them to install extra repos up front. Only mention one of these if the project actually hits that need:
+- **Messy code / fresh chat / hard bugs:** `Otacon-spec/skills-plain-english` (plain-English fork of `mattpocock/skills`: `improve-codebase-architecture`, `handoff`, `diagnosing-bugs`) or `obra/superpowers`
+- **Engine-specific deep dives (Godot/Unreal/Unity/Three.js):** `gamedev-skills/awesome-gamedev-agent-skills`
+- **Blender 3D modeling & rigging:** `EL4CTEO/blender-skills`
+- **Official catalogs:** `openai/skills` and `anthropics/skills`
 
 ---
 

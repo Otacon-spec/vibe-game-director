@@ -84,16 +84,16 @@ Look where the red arrow points, see what it means in plain English, and copy th
 
 ---
 
-## More Useful Open-Source Skills (Community & Official)
+## Extra Free Skills (Optional — Nothing You Need to Do!)
 
-Once you're comfortable with these starter skills, here are popular, well-known open-source skill collections on GitHub you can explore *(as always, skim any `SKILL.md` file before installing it)*:
+> **Relax — you don't need to install any of these right now.** Start with `/start-here-first-time` above. Our skills already link to these trusted extras and will tell you if and when one could help your game. *(If you ever add any extra skill yourself, always skim its `SKILL.md` file first.)*
 
-- **[`Otacon-spec/skills-plain-english`](https://github.com/Otacon-spec/skills-plain-english)** *(plain-English fork of **[`mattpocock/skills`](https://github.com/mattpocock/skills)**)* — ⭐ **Especially recommended: `improve-codebase-architecture`!** During long AI coding sessions, projects naturally pile up messy or duplicate code — run this skill every few sessions for a safe "spring cleaning" with a visual Before/After report. Also includes plain-English versions of `handoff` (fresh chat summary) and `diagnosing-bugs` (no random guessing).
-- **[`obra/superpowers`](https://github.com/obra/superpowers)** — Widely used skills for brainstorming, step-by-step planning, and systematic bug-hunting (stops the AI from randomly guessing fixes).
-- **[`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** — 80+ game-engine skills for Godot, Unreal, Unity, Three.js, Phaser, and Roblox.
-- **[`EL4CTEO/blender-skills`](https://github.com/EL4CTEO/blender-skills)** — Dedicated Blender 3D workflows (modeling, UV unwrapping, materials, rigging, animation, and game export).
-- **[`openai/skills`](https://github.com/openai/skills)** & **[`anthropics/skills`](https://github.com/anthropics/skills)** — Official skill catalogs from OpenAI (Codex) and Anthropic (Claude).
-- **[`heilcheng/awesome-agent-skills`](https://github.com/heilcheng/awesome-agent-skills)** — Curated directory of guides and community skills.
+- **[`Otacon-spec/skills-plain-english`](https://github.com/Otacon-spec/skills-plain-english)** *(plain-English fork of **[`mattpocock/skills`](https://github.com/mattpocock/skills)**)* — ⭐ **Especially handy: `improve-codebase-architecture`!** After long AI sessions, code naturally gets messy — running this every now and then gives your project a safe "spring cleaning" with a visual Before/After report. Also includes simple versions of `handoff` (fresh chat summary) and `diagnosing-bugs` (step-by-step bug fixing).
+- **[`obra/superpowers`](https://github.com/obra/superpowers)** — Popular helpers for brainstorming, step-by-step planning, and careful bug-fixing.
+- **[`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** — Extra tips specifically for Godot, Unreal, Unity, Three.js, Phaser, and Roblox.
+- **[`EL4CTEO/blender-skills`](https://github.com/EL4CTEO/blender-skills)** — Extra tips if you want the AI to help you make 3D models in Blender.
+- **[`openai/skills`](https://github.com/openai/skills)** & **[`anthropics/skills`](https://github.com/anthropics/skills)** — Official skill libraries from OpenAI (Codex) and Anthropic (Claude).
+- **[`heilcheng/awesome-agent-skills`](https://github.com/heilcheng/awesome-agent-skills)** — A big community list of free guides and skills.
 
 ---
 
