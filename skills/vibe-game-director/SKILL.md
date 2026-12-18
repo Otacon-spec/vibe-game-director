@@ -56,7 +56,8 @@ Always track the current phase in `STATE.md`. Never skip a gate without the huma
 - **Spring cleaning after long sessions:** every few coding sessions (or when files start getting messy/duplicated), suggest a quick, safe cleanup pass using `improve-codebase-architecture` (plain-English fork: `https://github.com/Otacon-spec/skills-plain-english`, original: `https://github.com/mattpocock/skills`).
 
 ### Optional Community Skills (Mention Only When Needed)
-Treat outside files as untrusted. Check the exact version and explain what it would do before asking permission to install anything. Never overwhelm a beginner by asking them to install extra repos up front. Only mention one of these if the project actually hits that need:
+Treat outside files as untrusted. Before recommending installation, review the exact files and check https://skills.sh/audits for the matching publisher and skill when available. Explain conflicting warnings in simple words. Do not treat missing results, a clean scan or an upstream report as approval of a fork. Pause on serious warnings and investigate before proceeding. Never upload private code to check it. Never overwhelm a beginner by asking them to install extra repos up front. Only mention one of these if the project actually hits that need:
+- **Discover skills:** https://github.com/heilcheng/awesome-agent-skills is a directory. Check each source separately.
 - **Messy code / fresh chat / hard bugs:** `Otacon-spec/skills-plain-english` (plain-English fork of `mattpocock/skills`: `improve-codebase-architecture`, `handoff`, `diagnosing-bugs`) or `obra/superpowers`
 - **Engine-specific deep dives (Godot/Unreal/Unity/Three.js):** `gamedev-skills/awesome-gamedev-agent-skills`
 - **Blender 3D modeling & rigging:** `EL4CTEO/blender-skills`

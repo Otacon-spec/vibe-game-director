@@ -98,17 +98,19 @@ As you play, you'll pick up useful words. For example, the invisible area where 
 
 You can skip this section. Your agent can suggest a helper when it becomes useful. **T3 Code** is one option for keeping project files and AI chats together.
 
+**Want to check a skill first?** Open [skills.sh security audits](https://skills.sh/audits) and match both the author and the skill name. Compare all three checks. If one flags a serious risk, pause and ask your agent to explain it before installing. Missing results or a green label alone cannot guarantee safety.
+
 <details>
 <summary>Explore other projects</summary>
 
 These projects can change. Review the files before installing anything.
 
-- **[`Otacon-spec/skills-plain-english`](https://github.com/Otacon-spec/skills-plain-english)** *(plain-English fork of **[`mattpocock/skills`](https://github.com/mattpocock/skills)**)* — ⭐ **Especially handy: `improve-codebase-architecture`!** After long AI sessions, code naturally gets messy — running this every now and then gives your project a safe "spring cleaning" with a visual Before/After report. Also includes simple versions of `handoff` (fresh chat summary) and `diagnosing-bugs` (step-by-step bug fixing).
+- **[`Otacon-spec/skills-plain-english`](https://github.com/Otacon-spec/skills-plain-english)** *(plain-English fork of **[`mattpocock/skills`](https://github.com/mattpocock/skills)**)* — ⭐ **Especially handy: `improve-codebase-architecture`!** After long AI sessions, code naturally gets messy — running this every now and then can help clean up your project with a visual Before/After report. The [original skill’s report](https://skills.sh/mattpocock/skills/improve-codebase-architecture) covers the original, so check our modified files separately. The collection also includes simple versions of `handoff` (fresh chat summary) and `diagnosing-bugs` (step-by-step bug fixing).
 - **[`obra/superpowers`](https://github.com/obra/superpowers)** — Popular helpers for brainstorming, step-by-step planning, and careful bug-fixing.
 - **[`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** — Extra tips specifically for Godot, Unreal, Unity, Three.js, Phaser, and Roblox.
 - **[`EL4CTEO/blender-skills`](https://github.com/EL4CTEO/blender-skills)** — Extra tips if you want the AI to help you make 3D models in Blender.
 - **[`openai/skills`](https://github.com/openai/skills)** & **[`anthropics/skills`](https://github.com/anthropics/skills)** — Official skill libraries from OpenAI (Codex) and Anthropic (Claude).
-- **[`heilcheng/awesome-agent-skills`](https://github.com/heilcheng/awesome-agent-skills)** — A big community list of free guides and skills.
+- **[`heilcheng/awesome-agent-skills`](https://github.com/heilcheng/awesome-agent-skills)** — A community directory for discovering skills. Before installing one, look it up on [skills.sh](https://skills.sh/audits).
 
 ---
 
