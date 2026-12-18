@@ -67,6 +67,8 @@ Look where the red arrow points, see what it means in plain English, and copy th
 > - **Read the `SKILL.md` files before installing them** — every skill in this repo is just short, plain-English text (no hidden code, no executables, no network scripts). You can read all 7 files in 2 minutes right here on GitHub.
 
 ### Steps
+> **Recommended tool:** If you want a clean, beginner-friendly workspace to run Codex, Claude, and other AI coding agents with threads and project files in one place, **T3 Code** is a great choice.
+
 1. Download or clone this repository:
    ```bash
    git clone https://github.com/Otacon-spec/vibe-game-director.git

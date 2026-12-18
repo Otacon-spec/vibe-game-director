@@ -35,6 +35,7 @@ For any step requiring login, registration, license agreement, or manual downloa
    - **Unreal Engine (Epic Games Launcher):** `https://www.unrealengine.com/download` (requires Epic account login)
    - **Unity Hub:** `https://unity.com/download` (requires Unity ID)
    - **GitHub (optional backup/publishing):** `https://github.com/signup`
+   - **T3 Code (recommended AI coding workspace, optional):** a clean desktop app for managing AI coding threads, skills, and project files without living in a raw terminal.
 2. Give **one clear instruction**: *"I opened the official page. Sign in / click Download, run the installer with default options, and tell me 'done' when it finishes."*
 3. Wait for the user. Never stack 4 login steps in one message.
 
