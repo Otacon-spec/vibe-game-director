@@ -31,6 +31,12 @@ Do **NOT** build a giant custom 3D editor from scratch. Build ONLY:
    - **Reset to defaults** button.
    - **Save (`tuning.json`)** button.
 
+## Let the player experiment
+- Capture the current values when opening the panel. **Before / After** temporarily switches between that snapshot and the live preview, keeping the camera and scene fixed. Never save a comparison by accident.
+- **Undo** reverses the last adjustment. **Reset** previews defaults and can itself be undone. **Save preset** keeps a named copy. Confirm overwrites, load a preset as a preview and persist active settings only on explicit Save. Keep approved values and presets intact on cancel or write failure.
+- Pause gameplay input while open. F1, Escape, × and a click outside close it without passing the click to gameplay. Offer Save or Discard if there are unsaved changes. Restore focus and mouse capture where supported.
+- Test comparison, undo, reset, preset recall, cancel, close and reopening after restart. Mark unsupported or untested controls honestly. When the player changes one value, point to the visible effect and optionally teach its name in one line.
+
 ## Precedence rule (so AI never overwrites human tweaks)
 - Whenever the game starts, it loads `tuning.json` on top of code defaults.
 - Before editing code or scenes, the AI **must read `tuning.json`**. If `_updatedBy: "human"`, the AI **must NOT reset or overwrite those numbers** unless the human explicitly asks to change them.

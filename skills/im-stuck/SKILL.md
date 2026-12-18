@@ -18,7 +18,7 @@ At that limit, on request, or when the conversation loses track, prepare a hando
 
 Explain why a fresh chat might help in one or two sentences, using the actual problem and the next untried check. For example, “I may be getting tangled up in my first guess about gravity. A fresh chat can read our notes and check whether the game sees you press Jump.” Make clear that two attempts are a reminder to pause, not a limit on the AI’s memory. Do not promise a reset or a fix.
 
-Offer a fresh chat in the same project. Explain that the game files stay in place. Give the creator this message in their language, filling in the bracketed parts:
+Include the protected list, current build evidence and next playable goal by reference. Never restore over approved work. Offer a fresh chat in the same project. Explain that the game files stay in place. Give the creator this message in their language, filling in the bracketed parts:
 
 > Continue [game name] in this folder. Read DESIGN.md, STATE.md and PARKING_LOT.md. Tell me where we stopped in one sentence. Check [next test] before editing. Avoid repeating [failed attempts]. Ask one simple question at a time.
 

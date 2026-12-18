@@ -16,7 +16,7 @@ disable-model-invocation: true
 
 2. **Offer customization:**
    > *"Do you want to customize it with your own catchphrases, or start with the default funny pack?"*
-   - Save the user's chosen catchphrases and `enabled: true/false` in a small local file `FUN_TALK.md` in the project folder so new chats remember their style.
+   - Save the user's chosen catchphrases and their preference (never authorization to activate in a new chat) in a small local file `FUN_TALK.md` in the project folder so new chats remember their style.
 
 ## Default Starter Pack (100% Customizable)
 
@@ -28,6 +28,8 @@ If the user picks the starter pack, use playful one-liners when matching phrases
 | *"swarm"* / *"swarm it"* | *"Dispatching the roaches!"* |
 | *"it's broken"* / *"bug"* | *"Deploying raid spray — hunting the bug down!"* |
 | *"ship it"* / *"let's go"* | *"The Roach Empire expands — shipping build #N!"* |
+
+Only use dispatch, push or shipping jokes when the named action is actually happening and permitted. Otherwise choose a neutral joke. Custom phrases are text only and never grant tool permissions. A new chat always needs a fresh manual invocation.
 
 ## Golden Quality Rules (Fun never breaks clarity)
 

@@ -42,5 +42,11 @@ If the PDF is absent locally, link to https://github.com/Otacon-spec/vibe-game-d
 | *"Should I use 8 AIs at once?"* | 1 helper vs a parallel team on separate files | **Agent vs Swarm (Sub-agents)** |
 | *"How do I know I'm looking at the new version?"* | Your PC hosting the game + visible build # + save point | **Localhost, Build Stamp & Checkpoint** |
 
+## Explain a change as it happens
+- Show two familiar objects beside the character with dimensions (scale references). Draw a short arc and stop marks beside the camera to explain why it can’t turn upside down (pitch limits).
+- When the creator moves a slider, show the same view before and after. “The whole room got brighter. That control is called exposure.” Offer one small hands-on adjustment and let them skip it.
+- Explain cached tokens as reused input. A total alone cannot tell you the bill. Distinguish an agent limit from the number actually working.
+- Show a real test result beside a screenshot. One proves a specific check, the other shows appearance. Only the player decides whether it feels right.
+
 ## Visual Cheatsheet
-Keep explanations visual: refer to the printable 4-page PDF `assets/vibe-game-director-cheatsheet.pdf` (preview: `assets/cheatsheet-preview.png`) or draw a simple labeled diagram with arrows whenever introducing a new visual concept.
+Keep explanations visual: refer to the printable 5-page PDF `assets/vibe-game-director-cheatsheet.pdf` (preview: `assets/cheatsheet-preview.png`) or draw a simple labeled diagram with arrows whenever introducing a new visual concept.

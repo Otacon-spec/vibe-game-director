@@ -7,6 +7,17 @@ description: Verification contract to eliminate false 'it is ready' claims, stal
 
 Load this skill before telling the user a change is live or ready to test.
 
+## Evidence for this build
+Report only applicable states, in everyday language. Each needs its own evidence. A later label never implies the earlier checks passed.
+- **Planned** — agreed goal only.
+- **Built** — produced the new runnable version. If only edited, say “edited, not built”.
+- **Auto-tested** — name the check, input and actual result. Mark simulated inputs [SIMULATED]. A scripted test can run in the real engine without a human playing.
+- **Visually verified** — inspected an actual frame from this version. Say exactly what it shows. Concept art is never proof.
+- **Player approved** — only the creator can confirm this after trying this version. Use [PLAYED LIVE] only for an actual human play session and identify who played. Playing and approval are separate.
+
+No invented progress, timer updates, worker counts or build numbers. State missing evidence or failures directly. Never carry approvals over to changed behavior.
+Before delivery check every protected item in DESIGN.md against this build. Compare matching camera views for visuals and replay the agreed actions for behavior. For 3D verify scale and camera extremes. If anything changed unexpectedly, report it and fix within scope or ask. Never silently replace the reference. If you cannot run a check, mark it unverified.
+
 ## The Verification Contract (non-negotiable)
 You are **forbidden** from saying *"it's ready"*, *"it's open"*, or *"it's fixed"* until ALL four checks pass:
 
@@ -26,8 +37,8 @@ Before running tests, inspect unfamiliar scripts and use isolation for untrusted
   - Version text configs (`DESIGN.md`, `STATE.md`, `tuning.json`, scripts, source code) in Git, and take explicit named milestone snapshots (or Git LFS if configured) for binary assets so the repo never balloons to gigabytes.
 
 ## Update `STATE.md` (max 25 lines)
-After every verified build, update `STATE.md` cleanly with:
-- Current Phase & Build #
+After each attempt, preserve the last working build and update `STATE.md` cleanly with:
+- Current phase, actual build ID, evidence, approval scope and protected-item checks
 - What works right now (3 bullets max)
 - Active `tuning.json` overrides
 - Next recommended step

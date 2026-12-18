@@ -47,6 +47,14 @@ Use my language and ask one simple question at a time.
 
 If your app offers slash commands, try `/im-stuck` or `/fun-talk`. Otherwise ask it to use the skill by name. `fun-talk` never runs on its own — it only starts if you run `/fun-talk` yourself (where you can turn it on, customize catchphrases, or turn it off anytime). The other five helpers cover planning, setup, controls, testing and visual explanations.
 
+## You direct the game
+
+Keep one folder per game. When you return, ask “Read STATE.md, check what works and suggest the next minute of play.” Try one change at a time. Ask for **Before / After**, **Undo**, **Reset** and named presets in the F1 panel.
+
+Tell the agent what you love. For example, “Keep the warm light over the door. It shows where to go.” The agent should save that choice in DESIGN.md, keep a reference picture when possible and check it in each new version. Extra ideas wait for your decision.
+
+**What did we actually test?** A plan, a working build, an automated test and a screenshot each tell you something different. Only you can approve how it feels after playing.
+
 ## What if I get stuck?
 
 Tell the agent what you expected and what happened instead. A screenshot helps if you can share one.
@@ -71,9 +79,9 @@ As you play, you'll pick up useful words. For example, the invisible area where 
 
 ### From Beginner to Pro
 
-[Download 24 illustrated terms (4 A4 pages)](assets/vibe-game-director-cheatsheet.pdf). Follow the arrows to see how light, movement and collisions work. Learn why your AI sometimes loses track of earlier messages.
+[Download 30 illustrated terms (5 A4 pages)](assets/vibe-game-director-cheatsheet.pdf). Follow the arrows to see how light, movement and collisions work. Page 5 covers scale, camera limits, protected choices, playtests, token usage and saved settings.
 
-[![Preview of all four illustrated pages](assets/cheatsheet-preview.png)](assets/vibe-game-director-cheatsheet.pdf)
+[![Preview of all five illustrated pages](assets/cheatsheet-preview.png)](assets/vibe-game-director-cheatsheet.pdf)
 
 ## Optional tools and skills
 

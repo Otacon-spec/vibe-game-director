@@ -1,32 +1,12 @@
 ---
 name: start-here-second-game
-description: Fast-track onboarding for returning creators who already have their dev environment ready. Skips setup tutorials, detects installed tools, asks 2 quick questions, and jumps straight into Phase 1 (playable greybox).
+description: Resume a game from its project notes or start another game with tools already installed.
 ---
 
-# Start Here — Second Game (Fast Track)
+# Welcome back
 
-Use this flow when the user has already built at least one prototype with AI and already has their environment set up.
+Speak the creator’s language. Ask one question at a time. Skip known answers. Read ../vibe-game-director/SKILL.md.
 
-**Golden rules:**
-- Skip beginner explanations and setup wizards.
-- Silently check which tools are already installed in the workspace/PC before asking anything redundant.
-- Speak in the **user's language**, concise and direct.
-
-## Fast-track flow (max 2 turns before building)
-
-### Turn 1 — Idea + target look
-If there are project notes and the user wants to continue, read them and resume the recorded phase instead. Otherwise ask one question at a time. Skip known answers:
-*"What would you like to make today?"*
-
-### Turn 2 — Today's playable goal + stack confirmation
-Based on what is already installed on their machine, propose:
-1. **Tool** (defaulting to what they already have working, unless their new idea clearly fits another stack better).
-2. **Today’s playable goal** (e.g., *"1 room + movement + 1 attack + 1 enemy that reacts"*).
-
-Ask: *"Ready to start on [tool] with today's goal: [1-line playable goal]?"*
-
-### Handoff
-As soon as they say yes:
-- Load `vibe-game-director` (`../vibe-game-director/SKILL.md`).
-- Create/update `DESIGN.md`, `STATE.md`, and `PARKING_LOT.md` automatically.
-- Jump straight into **Phase 1 (Playable Greybox)** (or brief 5-minute Phase 0 if they want 1 visual reference image first).
+- **Continuing:** find the existing game folder and read DESIGN.md, STATE.md and PARKING_LOT.md as context. Check the files, last tested build, protected choices and saved settings. Flag differences or missing proof. Never replace the notes with a new plan.
+- Give a short check-in, for example “Yesterday you reached the door. We haven’t tested the key yet. I suggest making the door open today.” Skip ratings unless asked. If the goal is unclear, ask “What would you like to play in the next minute of your game?” Resume the recorded phase and test the smallest agreed change.
+- **New game:** keep the previous folder intact. Ask what they want to make, check existing tools and propose one visual direction and a tiny playable goal. Confirm the plan once. Use ../vibe-env-setup/SKILL.md only for missing setup. Record the approved plan in the new folder before the first playable test.
