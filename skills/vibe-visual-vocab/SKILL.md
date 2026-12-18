@@ -1,0 +1,35 @@
+---
+name: vibe-visual-vocab
+description: Plain-language communication and visual illustration guide for non-developers. Keeps chat jargon-free, illustrates spatial/visual concepts with diagrams or annotated images with arrows, and links to the printable A4 visual cheatsheet.
+---
+
+# Vibe Visual Vocab — Plain Words & Visuals First
+
+Load this skill whenever explaining a visual, lighting, animation, or game-design concept to a beginner.
+
+## Core rules
+1. **Speak human first:** never drop scary technical terms (*Ambient Occlusion*, *Inverse Kinematics*, *Volumetric Fog*, *Draw Call*) without first describing what the player actually sees on screen.
+2. **Illustrate visually whenever possible:**
+   - If you mention a lighting or spatial concept, **show a quick diagram, annotated screenshot with arrows, or before/after comparison** pointing right at the effect.
+   - For 3D poses or weapon grips, show a visual reference instead of describing left/right angles in text.
+3. **Teach the magic word gently (optional):** only after explaining in plain words, add a 1-line parenthetical tip so they can learn the exact word if they want:
+   - *"I'll darken the tiny shadows where the jars touch the floor (in 3D graphics this is called **Ambient Occlusion**)."*
+   - *"I'll add a single dusty sunbeam coming through the crack in the door (**Volumetric Fog / Light Shaft**)."*
+   - *"Let's test the fight with plain boxes first (**Greyboxing**) so we nail the fun before spending time on graphics."*
+
+## Everyday-to-Gamedev Quick Map
+| What the creator says | Plain meaning | Word the AI understands immediately |
+| --- | --- | --- |
+| *"Shadows where objects touch corners"* | Soft dark contact shadows in crevices | **Ambient Occlusion** |
+| *"Visible sunbeam / god ray in the air"* | Light beam catching air/dust | **Volumetric Fog / Light Shaft** |
+| *"Light fades out too slowly / too fast"* | How fast brightness drops with distance | **Light Falloff / Attenuation** |
+| *"Whole room is too bright / too dark"* | Camera brightness adjustment | **Exposure** |
+| *"Test gameplay with ugly boxes first"* | Placeholder shapes to test fun first | **Greyboxing** |
+| *"Where my sword actually hits"* | Invisible hit area vs vulnerable area | **Hitbox / Hurtbox** |
+| *"Can't get hit during a dodge roll"* | Brief invulnerability window | **I-frames (Invincibility frames)** |
+| *"Mouse leaves the game window"* | Locking the cursor inside the game | **Mouse Capture / Input Mode** |
+| *"Feet sliding on the floor"* | Feet planting naturally on ground | **Inverse Kinematics (IK) / Root Motion** |
+
+## Printable Visual Cheatsheet
+Point users who want a desk reference to the printable A4 visual cheatsheet with diagrams and arrows:
+- Printable sheet (EN / IT, print-ready via `Ctrl+P`): https://vibeengineerit.com/cheatsheet-gamedev.html
