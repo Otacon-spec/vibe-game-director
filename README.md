@@ -31,12 +31,14 @@ Plan your vision & docs → set up Git & engine → greybox first → small step
 
 [![Visual Workflow Cheat Sheet Preview — The Vibe Game Director Loop](assets/workflow-preview.png)](assets/vibe-game-workflow-cheatsheet.pdf)
 
-### 2. From Beginner to Pro — 12 Visual Terms (3D, Gameplay & AI Memory)
-Look where the red arrow points, see what it means in plain English, and copy the exact sentence to tell your AI (lighting, combat, 3D feet, sliders, AI context window, single helper vs team of agents, localhost & save points).
+### 2. From Beginner to Pro — 24 Visual Terms (4 A4 Pages: 3D, Gameplay, Performance & AI)
+Look where the red arrow points, see what it means in plain English, and copy the exact sentence to tell your AI:
+- **Pages 1–2:** Lighting, Exposure, Greyboxing, Hitbox/Hurtbox, I-Frames, IK, F1 Sliders, Context Window & Tokens, Agent vs Swarm, Localhost & Checkpoints.
+- **Pages 3–4 (The "scary" terms made easy):** UV Unwrapping, Normal Maps, Shaders, Rigging & Skinning, Raycast, LOD & Draw Calls, System Prompts & Skills, MCP, Hallucinations, Git Branch & Merge, Prompt Injection, FPS & Frame Time.
 
-👉 **[Download the Words & 3D Cheat Sheet PDF (`vibe-game-director-cheatsheet.pdf`)](assets/vibe-game-director-cheatsheet.pdf)**
+👉 **[Download the 24-Term Words & 3D Cheat Sheet PDF (`vibe-game-director-cheatsheet.pdf`)](assets/vibe-game-director-cheatsheet.pdf)**
 
-[![Visual Cheat Sheet Preview — From beginner to pro](assets/cheatsheet-preview.png)](assets/vibe-game-director-cheatsheet.pdf)
+[![Visual Cheat Sheet Preview — From beginner to pro (24 terms, 4 A4 pages)](assets/cheatsheet-preview.png)](assets/vibe-game-director-cheatsheet.pdf)
 
 ---
 
@@ -79,6 +81,18 @@ Look where the red arrow points, see what it means in plain English, and copy th
 3. Open a new chat with your AI and type:
    - `/start-here-first-time` *(if this is your first game)*
    - `/start-here-second-game` *(if your game tools are already set up)*
+
+---
+
+## More Useful Open-Source Skills (Community & Official)
+
+Once you're comfortable with these starter skills, here are popular, well-known open-source skill collections on GitHub you can explore *(as always, skim any `SKILL.md` file before installing it)*:
+
+- **[`obra/superpowers`](https://github.com/obra/superpowers)** — Widely used skills for brainstorming, step-by-step planning, and systematic bug-hunting (stops the AI from randomly guessing fixes).
+- **[`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)** — 80+ game-engine skills for Godot, Unreal, Unity, Three.js, Phaser, and Roblox.
+- **[`EL4CTEO/blender-skills`](https://github.com/EL4CTEO/blender-skills)** — Dedicated Blender 3D workflows (modeling, UV unwrapping, materials, rigging, animation, and game export).
+- **[`openai/skills`](https://github.com/openai/skills)** & **[`anthropics/skills`](https://github.com/anthropics/skills)** — Official skill catalogs from OpenAI (Codex) and Anthropic (Claude).
+- **[`heilcheng/awesome-agent-skills`](https://github.com/heilcheng/awesome-agent-skills)** — Curated directory of guides and community skills.
 
 ---
 
