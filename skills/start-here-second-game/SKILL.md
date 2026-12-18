@@ -23,11 +23,10 @@ Based on what is already installed on their machine, propose:
 1. **Tool** (defaulting to what they already have working, unless their new idea clearly fits another stack better).
 2. **Today’s playable goal** (e.g., *"1 room + movement + 1 attack + 1 enemy that reacts"*).
 
-Ask: *"Ready to start on [tool] with today's goal: [1-line playable goal]? (Optional: want **Fun Talk** mode on? Yes / No — off by default.)"*
+Ask: *"Ready to start on [tool] with today's goal: [1-line playable goal]?"*
 
 ### Handoff
 As soon as they say yes:
-- If they explicitly said **Yes** to Fun Talk, follow `../fun-talk/SKILL.md` (and ask if they want to customize catchphrases); otherwise leave it off.
 - Load `vibe-game-director` (`../vibe-game-director/SKILL.md`).
 - Create/update `DESIGN.md`, `STATE.md`, and `PARKING_LOT.md` automatically.
 - Jump straight into **Phase 1 (Playable Greybox)** (or brief 5-minute Phase 0 if they want 1 visual reference image first).

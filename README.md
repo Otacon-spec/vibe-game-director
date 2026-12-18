@@ -43,9 +43,9 @@ Use my language and ask one simple question at a time.
 | First game | “Help me make my first game.” | `start-here-first-time` |
 | Tools already set up | “Let's make another game.” | `start-here-second-game` |
 | Something broke | “I'm stuck. My player won't jump.” | `im-stuck` |
-| Playful banter *(optional, off by default)* | “Turn on Fun Talk.” | `fun-talk` |
+| Playful banter *(manual opt-in only)* | Type `/fun-talk` | `fun-talk` |
 
-If your app offers slash commands, try `/im-stuck` or `/fun-talk`. Otherwise ask it to use the skill by name. `fun-talk` stays off unless you choose to turn it on (and you can customize its catchphrases or turn it off anytime). The other five helpers cover planning, setup, controls, testing and visual explanations.
+If your app offers slash commands, try `/im-stuck` or `/fun-talk`. Otherwise ask it to use the skill by name. `fun-talk` never runs on its own — it only starts if you run `/fun-talk` yourself (where you can turn it on, customize catchphrases, or turn it off anytime). The other five helpers cover planning, setup, controls, testing and visual explanations.
 
 ## What if I get stuck?
 
