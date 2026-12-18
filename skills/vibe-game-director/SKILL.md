@@ -29,7 +29,7 @@ Always track the current phase in `STATE.md`. Never skip a gate without the huma
 
 ### Phase 0 — Quick Vision (Timebox: 10 minutes max)
 - Goal: lock in **1 visual reference image** and **1 playable goal for today**.
-- Do NOT spend 45 minutes micro-iterating 2D concept art. After 2–3 visual options, ask the human to pick one and freeze it as the reference.
+- Do NOT spend 45 minutes micro-iterating 2D concept art. Show achievable scenes for the actual target device. Label references, identify any required assets, and separate today’s playable goal from later visual upgrades. After 2–3 visual options, ask the human to pick one and freeze it as the reference.
 - If the dev environment is not ready yet, run `../vibe-env-setup/SKILL.md` first.
 - **Gate 0:** Human approves the visual direction and today's playable goal.
 

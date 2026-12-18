@@ -50,11 +50,14 @@ If your app offers slash commands, try `/im-stuck`. Otherwise ask it to use the 
 
 > “I want to steer a little boat and catch falling stars.”
 
-**Pick a look.** Which boat would you like to steer? Click any picture to see it up close. These are concept images. We chose a simple 2D version for the playable demo.
+**Pick a look.** These three AI illustrations show possible art directions for a quiet lake. Click a picture to enlarge it. The game you can play below uses simple 2D shapes.
 
-| Hand-drawn 2D | Stylized 3D | Realistic 3D |
+| 2D · Start here | Stylized 3D · More work | Realistic 3D · Advanced |
 | :---: | :---: | :---: |
-| [![Illustrated sailboat against a violet sunset](assets/boat-2d.png)](assets/boat-2d.png) | [![Sculpted wooden boat on faceted waves](assets/boat-3d.png)](assets/boat-3d.png) | [![Moonlit sailboat with translucent sails and detailed spray](assets/boat-realistic.png)](assets/boat-realistic.png) |
+| [![Flat shapes and a few short lines on calm water](assets/boat-2d.png)](assets/boat-2d.png) | [![A low-poly sailboat on a flat lake](assets/boat-3d.png)](assets/boat-3d.png) | [![Wooden dinghy with fabric sails on still water](assets/boat-realistic.png)](assets/boat-realistic.png) |
+| Draw a boat and slide a few lines across the lake. | Build the hull and sails from simple shapes. Use a flat surface for water. | Start with a detailed boat model, wood and cloth textures, and carefully placed light. |
+
+**Keep the water simple.** A tiny up-and-down motion can make the boat feel afloat. Skip spray, breaking waves and fluid simulation for the first version. Try the controls before adding detail.
 
 **Try the movement.** Catch five stars before you miss three. Start with simple blocks, then use **F1** or **Settings** to adjust how fast the boat moves.
 
